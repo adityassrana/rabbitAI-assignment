@@ -1,6 +1,7 @@
 # Find the Gaussian
 
 A simple script for finding the standard deviation of the Gaussian filter used to blur an image.
+A sample usage of the Gaussian filter implemented along with the loss functions can be found in `sample_usage.ipynb`
 
 ## Results
 

@@ -1,3 +1,7 @@
+# Report
+
+The report for the task can be found in `LOG.md`
+
 # Task Description
 
 The goal is to create a differentiable [gaussian blur](https://en.wikipedia.org/wiki/Gaussian_blur) filter for pytorch and use it to estimate the amount of blur on the provided images.

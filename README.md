@@ -7,10 +7,10 @@ Note that you do not want to estimate a full (arbitrary) 2D convolution kernel b
 
 Please implement, in pytorch:
 
-- a gaussian blur function 
+- a gaussian blur function
 - apply this function to the included input.png image with some sigma, to check that it indeed blurs the image
 - calculate the loss between the blurred.png image and the blur you apply to input.png
-- make certain that the function is differentiable with respect to the blur strength (sigma) by checking the gradient for the sigma parameter is non-negative when doing backpropagation on the loss calculated above
+- make certain that the function is differentiable with respect to the blur strength (sigma) by checking the gradient for the sigma parameter is non-zero when doing backpropagation on the loss calculated above
 - estimate the correct sigma which was used to generate blur.png from input.png, by optimizing sigma using e.g. Adam or SGD
 
 While doing this please:
